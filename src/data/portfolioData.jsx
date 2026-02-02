@@ -1,5 +1,5 @@
 import { FaGithub, FaLinkedin, FaEnvelope, FaPhone, FaReact, FaNodeJs, FaDatabase, FaCode, FaHtml5, FaCss3Alt, FaWordpress, FaFigma, FaJava, FaAws } from 'react-icons/fa'; // Example icons
-import { SiExpress, SiMongodb, SiFirebase, SiTailwindcss, SiJavascript, SiTypescript, SiCplusplus, SiPython, SiMysql, SiDocker, SiKubernetes, SiSpringboot } from 'react-icons/si'; // More specific tech icons
+import { SiExpress, SiMongodb, SiFirebase, SiTailwindcss, SiJavascript, SiTypescript, SiCplusplus, SiPython, SiMysql, SiDocker, SiKubernetes, SiSpringboot, Si365Datascience } from 'react-icons/si'; // More specific tech icons
 
 export const personalInfo = {
   name: "Rajiv Ranjan",
@@ -15,13 +15,13 @@ export const personalInfo = {
 export const education = [
   {
     institution: "ABV-IIITM Gwalior",
-    degree: "Integrated Post Graduate (B.Tech + M.Tech) in Information Technology",
-    duration: "2022 – 2026", // Placeholder - update with actual duration
+    degree: "Bachelor of Technology in Computer Science and Engineering",
+    duration: "2022 - 2026", // Placeholder - update with actual duration
     
   },
   {
-    institution: "Senior Secondary School", // Placeholder - update with actual school name
-    degree: "Diploma",
+    institution: "Govt. Polytechnic Gopalganj", // Placeholder - update with actual school name
+    degree: "Diploma in Civil Engineering",
     duration: "2018 - 2021", // Placeholder - update with actual duration
     
   },
@@ -30,53 +30,53 @@ export const education = [
 
 export const projects = [
   {
-    title: "E-Commerce Platform",
+    title: "Graphic-Lab",
+    tech: ["Next JS", "Node.js", "Typescript", "Convex DB"],
+    description: "Built a real-time collaborative whiteboard enabling multiple users to draw and edit together. Implemented smooth canvas interactions like move, resize, and undo/redo with efficient shared state management.",
+    date: "2025",
+    githubLink: "https://github.com/SunnySingh28/graphic-lab", // Placeholder
+    liveLink: null, // Placeholder
+    category: "Full Stack",
+    icon: <FaReact size={24} className="text-accent-1"/>
+  },
+  {
+    title: "Quizi",
     tech: ["React JS", "Node.js", "Express.js", "MongoDB"],
-    description: "Built a full-featured e-commerce platform with user authentication, product catalog, shopping cart, and payment integration. Implemented RESTful APIs and responsive UI design.",
-    date: "2024 – Present",
-    githubLink: "https://github.com/rajivranjan/ecommerce-platform", // Placeholder
-    liveLink: null, // Placeholder
-    category: "Full Stack",
-    icon: <FaReact size={24} className="text-accent-1"/>
-  },
-  {
-    title: "Task Management System",
-    tech: ["React JS", "Node.js", "Express.js", "MySQL"],
-    description: "Developed a collaborative task management application with real-time updates, task assignment, progress tracking, and team collaboration features. Increased team productivity by 30%.",
+    description: "A full-stack quiz platform supporting real-time quiz sessions, timers, and performance analytics, built with modern web technologies and containerized deployment for scalability and consistency.",
     date: "2024",
-    githubLink: "https://github.com/rajivranjan/task-manager", // Placeholder
+    githubLink: "https://github.com/SunnySingh28/quizi", // Placeholder
     liveLink: null, // Placeholder
     category: "Full Stack",
     icon: <FaReact size={24} className="text-accent-1"/>
   },
   {
-    title: "Student Portal System",
-    tech: ["Java", "Spring Boot", "MySQL", "REST API"],
-    description: "Created a comprehensive student portal for IIITM Gwalior with course registration, grade tracking, and attendance management. Served 500+ students with 99% uptime.",
-    date: "2023 – 2024",
-    githubLink: "https://github.com/rajivranjan/student-portal", // Placeholder
-    liveLink: null, // Placeholder
-    category: "Backend",
-    icon: <FaJava size={24} className="text-accent-1"/>
-  },
-  {
-    title: "Real-time Chat Application",
-    tech: ["React JS", "Node.js", "Socket.io", "MongoDB"],
-    description: "Built a real-time chat application with features like group chats, file sharing, message encryption, and typing indicators. Supports 1000+ concurrent users.",
-    date: "2023",
-    githubLink: "https://github.com/rajivranjan/chat-app", // Placeholder
-    liveLink: null, // Placeholder
-    category: "Full Stack",
-    icon: <FaNodeJs size={24} className="text-accent-1"/>
-  },
-  {
-    title: "Data Analytics Dashboard",
-    tech: ["Python", "Flask", "React.js", "PostgreSQL"],
-    description: "Developed an interactive analytics dashboard for visualizing complex datasets with real-time charts, filters, and export functionality. Reduced data analysis time by 50%.",
-    date: "2023",
-    githubLink: "https://github.com/rajivranjan/analytics-dashboard", // Placeholder
+    title: "Blinkit Sales Performance Analysis",
+    tech: ["Power BI" , "Excel"],
+    description: "A data analysis project that uncovers sales and outlet performance trends using dashboards and KPIs, highlighting actionable business insights through structured data processing and visualization.",
+    date: "2025",
+    githubLink: "https://github.com/SunnySingh28/BlinkIT-Sales-Performance-Analysis", // Placeholder
     liveLink: null, // Placeholder
     category: "Data Analytics",
+    icon: <SiMysql  size={24} className="text-accent-1"/>
+  },
+  {
+    title: "Docubot",
+    tech: ["Python", "Django", "PyTorch"],
+    description: "An intelligent document assistant that enables semantic search and question answering over PDFs and text files using transformer-based embeddings, delivering real-time insights through an interactive web interface.",
+    date: "2024",
+    githubLink: "https://github.com/SunnySingh28/docubot", // Placeholder
+    liveLink: null, // Placeholder
+    category: "AI/ML",
+    icon: <SiPython size={24} className="text-accent-1"/>
+  },
+  {
+    title: "Talentscout",
+    tech: ["Python", "FastAPI", "MongoDB"],
+    description: "An autonomous AI recruiting agent that sources LinkedIn profiles, scores candidates using multi-factor fit algorithms, and generates personalized outreach messages at scale using LLMs and FastAPI.",
+    date: "2025",
+    githubLink: "https://github.com/SunnySingh28/talentscout", // Placeholder
+    liveLink: null, // Placeholder
+    category: "AI/ML",
     icon: <SiPython size={24} className="text-accent-1"/>
   },
 ];
@@ -84,7 +84,6 @@ export const projects = [
 export const skills = {
   languages: [
     { name: "C/C++", icon: <SiCplusplus /> },
-    { name: "Java", icon: <FaJava /> },
     { name: "Python", icon: <SiPython /> },
     { name: "JavaScript", icon: <SiJavascript /> },
     { name: "TypeScript", icon: <SiTypescript /> },
@@ -94,7 +93,6 @@ export const skills = {
     { name: "React JS", icon: <FaReact /> },
     { name: "Node JS", icon: <FaNodeJs /> },
     { name: "Express JS", icon: <SiExpress /> },
-    { name: "Spring Boot", icon: <SiSpringboot /> },
     { name: "Tailwind CSS", icon: <SiTailwindcss /> },
   ],
   toolsAndPlatforms: [
@@ -111,19 +109,17 @@ export const leadershipAndInvolvement = [
   {
     role: "Research Intern",
     organization: "ABV-IIITM Gwalior",
-    duration: "Jan 2025 – Jul 2025",
+    duration: "May 2025 - Aug 2025",
     points: [
-      "Conducted research on cutting-edge technologies and contributed to academic projects.",
-      "Collaborated with faculty and research teams to develop innovative solutions.",
+      "I explored how real-time collaboration works by building an interactive whiteboard where multiple users can draw, edit, and sync changes instantly. The focus was on making interactions feel smooth and natural while efficiently handling shared state and user actions behind the scenes.",
     ],
   },
   {
     role: "SDE Intern",
     organization: "Finexos",
-    duration: "Jul 2025 – Jan 2026",
+    duration: "Nov 2024 - April 2025",
     points: [
-      "Developed and maintained scalable software solutions for fintech applications.",
-      "Collaborated with cross-functional teams to deliver high-quality features on schedule.",
+      "I worked on improving how business data is visualized by building clean and responsive dashboard interfaces. Most of my time went into refining the user experience, making the UI faster, and ensuring live data updates felt seamless and reliable.",
     ],
   },
 ];

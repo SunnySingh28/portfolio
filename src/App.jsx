@@ -20,8 +20,8 @@ function App() {
         <Experience />
         <Skills />
         <Projects />
-        <Contact />
         <Education />
+        <Contact />
       </main>
       <Footer />
       <ScrollToTop /> {/* Optional */}

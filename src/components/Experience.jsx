@@ -30,7 +30,7 @@ const Experience = () => {
   return (
     <section id="experience" className="py-20 bg-secondary-bg">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionTitle id="experience-title">Leadership & Involvement</SectionTitle>
+        <SectionTitle id="experience-title">Experience</SectionTitle>
 
         <div className="relative max-w-5xl mx-auto mt-12 sm:mt-16">
           {/* Central Timeline Line: Positioned to align with the center of the icon holder */}
@@ -65,13 +65,14 @@ const Experience = () => {
                 <p className="text-sm sm:text-md text-accent-2/90 font-semibold mb-2 sm:mb-3">{item.organization}</p>
                 
                 {item.points.length > 0 ? (
-                  <ul className="list-disc list-inside space-y-1.5 text-text-secondary pl-1">
-                    {item.points.map((point, i) => (
-                      <li key={i} className="text-xs sm:text-sm leading-relaxed sm:leading-normal">
-                        {point}
-                      </li>
-                    ))}
-                  </ul>
+                  // <ul className="list-disc list-inside space-y-1.5 text-text-secondary pl-1">
+                  //   {item.points.map((point, i) => (
+                  //     <li key={i} className="text-xs sm:text-sm leading-relaxed sm:leading-normal">
+                  //       {point}
+                  //     </li>
+                  //   ))}
+                  // </ul>
+                  <p>{item.points}</p>
                 ) : (
                   <p className="text-text-secondary/80 italic text-xs sm:text-sm">Details forthcoming.</p>
                 )}
